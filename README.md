@@ -1,34 +1,49 @@
-### Hi, I'm Panos 👋
+<h1 align="center">Hi, I'm Panos 👋</h1>
+
+<p align="center">
+  <b>Senior Full-Stack Software Engineer</b> · Python & TypeScript · building with AI agents<br/>
+  Based in Greece 🇬🇷 · Open to contracting
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/panosangelopoulos/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:panos.angelopoulos@outlook.com"><img src="https://img.shields.io/badge/Email-333333?style=flat&logo=maildotru&logoColor=white" alt="Email"/></a>
+</p>
 
 ---
 
-<!-- I'm Panos, I'm a Full Stack Developer with more than 10 years of professional experience.
+### About me
 
-My primary focus over the past 10 years has been Javascript & Python development, namely Django, Flask, Node.js, React and React Native. I'm also experienced with frontend development including HTML, CSS and jQuery, Express, MongoDB.
+I'm a software engineer with **10+ years** of experience shipping web and mobile products end to end, from APIs and data models to the UI people actually use.
 
-I have done a substantial amount of backend work that has allowed me to become familiar with a number of different technologies and frameworks that aren't necessarily limited to web. I'm comfortable with SQL and have worked with a number of relational databases, primarily Postgres and MySQL.
+These days I work **AI-native**: I pair with coding agents every day, design LLM-powered workflows, and care about the engineering around them (context, tooling, evals and guardrails) so AI speeds up delivery without cutting corners on quality.
 
-My collegiate training and first four years of professional career revolved primarily around PHP, Java and Angular.
+- 🧠 **Now:** agentic engineering, LLM integrations, developer tooling
+- 🛠️ **Core:** Python (Django, FastAPI, Flask) · TypeScript / JavaScript (Node.js, React, React Native)
+- 🗄️ **Data:** PostgreSQL, MySQL, MongoDB · GraphQL & REST
+- 🌱 **Exploring:** open source, digital accessibility, application security
+- 🎓 BSc in Computer Science, BEd in Computer Science, MSc in Computer Science
 
-In addition to development, i hold two Bachelor (Bachelor of Science & Bachelor of Education) and a Master degree all of them in Computer Science..-->
+### Tech stack
 
-#### I'm an Software Engineer based in Greece 🏖️.
+<p>
+  <img src="https://skillicons.dev/icons?i=python,django,fastapi,flask,ts,js,nodejs,react,postgres,mysql,mongodb,graphql,docker,aws,githubactions&perline=15" alt="Tech stack"/>
+</p>
 
-- 😎 Open to contracting opportunities if the project sounds cool.
-- ⚙️ Love workin with: `.py`, `.js`, `.jsx`, `.ts`, `.html`, `.tsx`, `.json`, `.yml`
-- 🌍 I support and volunteer with: **Coder Dojo**
-- 💅 Active community member of: **Coder Dojo**
-- 🌱 Learning more about and studying: **Open Source, Digital Accessibility, Security**
-- 📫 Reach me asap: panos.angelopoulos@outlook.com
-- 💜 Interests: Ski, Kitesurf, Hiking, cryptocurrency enthusiast, foodie, 🐶 Kira.
-- 😄 Passionate about digitalize processes.
+### Open source & community
 
-🖥️ [FastAPI Health check](https://github.com/jtom38/fastapi_healthcheck)
-🖥 [Django GraphQL Auth](https://django-graphql-auth.readthedocs.io/en/latest/)
-🖥 [ReactJS](https://github.com/reactjs/el.reactjs.org)
+- 🤝 Volunteer and mentor at **[CoderDojo](https://coderdojo.com/)**, helping kids learn to code
+- 📦 Involved with [FastAPI Health Check](https://github.com/jtom38/fastapi_healthcheck), [Django GraphQL Auth](https://django-graphql-auth.readthedocs.io/en/latest/) and the [Greek React docs](https://github.com/reactjs/el.reactjs.org)
 
-#### Find me around the web 🌎:
+### Away from the keyboard
 
-- 💼 Connecting and sharing professional updates on <a href="https://www.linkedin.com/in/panosangelopoulos/">LinkedIn</a>
+🎿 Skiing · 🪁 Kitesurfing · 🥾 Hiking · 🍽️ Good food · 🐶 Walks with Kira
 
-![My github stats](https://github-readme-stats.vercel.app/api?username=panosangelopoulos&show_icons=true)
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=panosangelopoulos&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=panosangelopoulos&layout=compact&hide_border=true&theme=transparent" alt="Top languages" height="165"/>
+</p>
+
+<p align="center"><i>Always happy to talk about clean architecture, AI-assisted engineering, or the best kitesurf spots in Greece. 🌊</i></p>
