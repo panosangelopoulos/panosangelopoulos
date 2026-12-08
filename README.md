@@ -51,9 +51,4 @@ These days I work **AI-native**: I pair with coding agents every day, design LLM
 
 ---
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=panosangelopoulos&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=panosangelopoulos&layout=compact&hide_border=true&theme=transparent" alt="Top languages" height="165"/>
-</p>
-
 <p align="center"><i>Always happy to talk about clean architecture, AI-assisted engineering, or the best kitesurf spots in Greece. 🌊</i></p>
