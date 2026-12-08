@@ -39,8 +39,6 @@ These days I work **AI-native**: I pair with coding agents every day, design LLM
 **My projects**
 
 - 🛡️ **[django-signal-guard](https://github.com/panosangelopoulos/django-signal-guard)**: makes Django signal failures loud by catching bulk writes that silently skip your `pre_save` / `post_save` receivers
-- 💱 **[forex_calculator](https://github.com/panosangelopoulos/forex_calculator)**: calculates profit and loss for forex trades
-- 🚗 **[car-tax-calc](https://github.com/panosangelopoulos/car-tax-calc)**: online calculator for car taxes in Greece
 - 🪙 **[django_bitgo](https://github.com/panosangelopoulos/django_bitgo)**: Django library for the BitGo API
 
 **Community**
