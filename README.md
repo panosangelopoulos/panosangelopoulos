@@ -6,7 +6,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/panosangelopoulos/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:panos.angelopoulos@outlook.com"><img src="https://img.shields.io/badge/Email-333333?style=flat&logo=maildotru&logoColor=white" alt="Email"/></a>
 </p>
 
